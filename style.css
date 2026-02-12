@@ -1,0 +1,43 @@
+body{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-color:#C8E4E6;
+    font-size: 30px;
+}
+#axis1{
+    width:200px;
+    border-radius:50%;
+      border:5px solid rgb(24, 1, 1)
+}
+
+b.axis2{
+    font-size:30px;
+}
+
+.axis4{
+
+    margin-left:80%;
+}
+
+
+
+.axis3{
+    background-color:black;
+    color:white;
+    padding:20px;
+}
+
+h3,li,ul{
+    display:inline-block;
+}
+.axis6{
+    
+    color:red;
+}
+
+.axis20{
+    
+    color:red;
+}
+
+
+
